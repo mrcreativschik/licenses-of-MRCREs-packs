@@ -1,0 +1,232 @@
+# Solaris Transport Pack License
+
+Copyright (c) 2026, the pack's author (the "Author"). All rights reserved.
+
+This content pack (the "Pack"), including all models, textures, sounds,
+scripts, configuration files it contains, and the assembly as a whole, is
+subject to copyright and protected by law. Using the Pack means you agree to
+the terms set out below.
+
+Some base 3D models, base textures, and sound effects included in the Pack
+were created by third-party authors and are used either with their personal
+permission or under their respective licenses — see [CREDITS.md](./CREDITS.md),
+which is an integral part of this license. In case of any conflict between
+this file and CREDITS.md regarding a specific asset, the terms specified in
+CREDITS.md take precedence.
+
+## Permitted
+
+- **Playing:** Downloading and using the Pack **in the game Minecraft only**:
+  in singleplayer, on your own server (including for that server's players),
+  and for personal client-side modifications.
+- **Content Creation:** Creating and publishing screenshots, videos, streams,
+  and other media featuring the Pack, provided the Pack's name is credited
+  and a link to the original publication page (Modrinth/CurseForge, etc.) is
+  included.
+- **Custom Liveries (Retextures):** Creating and distributing custom paint
+  schemes (liveries) as **separate texture/livery add-on packs**, provided
+  that:
+  1. Your add-on contains **only** the modified texture files and necessary
+     livery configuration files (no 3D models or original Pack assets are
+     repackaged).
+  2. Proper credit and a direct link to the original Solaris Transport Pack
+     page are clearly provided.
+- **Modpacks:** Including the Pack in publicly available, non-commercial
+  modpacks on platforms such as Modrinth or CurseForge, **strictly via the
+  platform's official dependency system** (so the Pack is downloaded directly
+  from its official page rather than re-uploaded inside the modpack archive).
+
+## Prohibited without the Author's explicit written permission
+
+- Using original models, textures, sounds, scripts, or other assets created
+  by the Author (see CREDITS.md) anywhere other than the game Minecraft —
+  including in other games, engines, applications, 3D editors, other
+  platforms, or for any purpose not directly related to playing Minecraft.
+- Modifying, editing, or reworking the 3D models included in the Pack
+  (including remodeling, mesh extraction, or converting to another format)
+  and distributing such derivative versions.
+- Distributing the Pack or any of its assets (models, textures, sounds,
+  configurations) separately, partially, or bundled directly inside other
+  packs, mods, or server archives.
+- Porting models or other Pack assets to other platforms, engines, games
+  (including back-porting to OMSI or other simulators), or versions of
+  Minecraft/base mods other than those officially supported by the Pack.
+- Using the Pack or any part of it in commercial projects, including
+  monetized modpacks, paid access servers, or paid commissions.
+- Re-uploading the Pack or any part of it to third-party websites/platforms
+  under your own name or without crediting the original Author.
+
+Any use of the Author's work outside of Minecraft (e.g., in a portfolio,
+commercial 3D visualization, other games, etc.) is only possible by separate
+written agreement with the Author.
+
+## Third-party assets and technical adaptation
+
+Base 3D models, base textures (templates/UV maps), and sound effects listed
+in CREDITS.md as created by third-party authors remain the intellectual
+property of their respective owners.
+
+To ensure compatibility and maximum performance in Minecraft, the Author has
+performed the following technical adaptations:
+- **3D Models:** Base geometry was heavily optimized and reworked by the
+  Author for Minecraft.
+- **Textures:** Original base textures were converted to `.png` format solely
+  for game compatibility; custom liveries (paint schemes) created by the
+  Author are the Author's original work.
+- **Sounds:** Third-party audio files were converted and configured to work
+  within Minecraft's sound engine.
+
+The inclusion of third-party assets in this Pack applies only to their use as
+part of Solaris Transport Pack in its current form and **does not grant any
+third party** the right to extract, port, modify, or use these assets
+separately from the Pack. Any separate use of third-party models, base
+textures, or sounds (extraction, porting to another game/platform, editing,
+etc.) is governed strictly by the respective author's terms in CREDITS.md
+and requires **their personal permission or compliance with their original
+license**. The Pack's Author has no authority to grant permissions on behalf
+of third-party creators.
+
+## Disclaimer
+
+"Solaris", "Urbino", "Trollino", and related model names and designs are
+trademarks of Solaris Bus & Coach sp. z o.o. This Pack is an unofficial,
+fan-made project and is not affiliated with, endorsed, or sponsored by
+Solaris Bus & Coach sp. z o.o.
+
+## Violation of terms
+
+Using the Pack or its parts in violation of the terms above constitutes
+infringement of the Author's copyright (and, regarding third-party models, the
+rights of their respective authors) and may result in a takedown request on
+hosting platforms (including, but not limited to, DMCA complaints), as well as
+other legal remedies available under applicable law.
+
+## Requesting permission
+
+To request permission for uses beyond those listed above (porting, custom
+distribution, commercial use, etc.), contact the Author directly through the
+project page on Modrinth or other contact details listed there.
+
+---
+
+This license applies to versions of the Pack published from the date of its
+adoption onward. Versions previously distributed under the CC-BY-4.0 license
+remain available under CC-BY-4.0 to those who obtained them before the license
+change; this does not affect the application of this license to all subsequent
+updates and releases of the Pack.
+
+---
+
+# Лицензия Solaris Transport Pack
+
+Copyright (c) 2026, автор пака (далее — «Автор»). Все права защищены.
+
+Настоящий контент-пак («Пак»), включая все входящие в него модели, текстуры,
+звуки, скрипты, конфигурационные файлы и сборку в целом, является объектом
+авторского права и охраняется законом. Использование Пака означает согласие с
+условиями, изложенными ниже.
+
+Часть базовых 3D-моделей, исходных текстур и звуковых эффектов, входящих в
+Пак, создана сторонними авторами и используется с их персонального
+разрешения либо на условиях их собственных лицензий — см. файл
+[CREDITS.md](./CREDITS.md), который является неотъемлемой частью настоящей
+лицензии. При противоречии между этим файлом и CREDITS.md в отношении
+конкретного ассета приоритет имеют условия, указанные в CREDITS.md.
+
+## Разрешается
+
+- **Использование в игре:** Скачивать и использовать Пак **только в игре
+  Minecraft**: в одиночной игре, на собственном сервере (в том числе для
+  игроков этого сервера), а также для личных модификаций клиента.
+- **Медиаконтент:** Создавать и публиковать скриншоты, видео, стримы и иной
+  контент с использованием Пака, при условии указания названия Пака и ссылки
+  на оригинальную страницу публикации (Modrinth/CurseForge и т.п.).
+- **Пользовательские ливреи (перекраски):** Создавать и распространять
+  собственные окраски (ливреи) в виде **отдельных аддон-паков с текстурами**,
+  при соблюдении двух условий:
+  1. Аддон содержит **только** изменённые файлы текстур и необходимые
+     конфигурационные файлы ливреи (без включения 3D-моделей или иных
+     оригинальных ассетов Пака в архив).
+  2. Указано авторство Solaris Transport Pack и приведена прямая ссылка на
+     официальную страницу Пака.
+- **Сборки (модпаки):** Включать Пак в публичные бесплатные сборки на
+  площадках Modrinth или CurseForge **исключительно через официальную систему
+  зависимостей площадки** (файл должен скачиваться с официальной страницы
+  Пака, а не перезаливаться внутрь архива сборки).
+
+## Запрещается без явного письменного разрешения Автора
+
+- Использовать оригинальные модели, текстуры, звуки, скрипты и иные ассеты,
+  созданные Автором (см. CREDITS.md), где-либо, кроме игры Minecraft — в том
+  числе в других играх, движках, приложениях, 3D-редакторах, на других
+  платформах или в любых целях, не связанных напрямую с игрой в Minecraft.
+- Изменять, редактировать, перерабатывать 3D-модели, входящие в Пак (включая
+  ремоделинг, извлечение геометрии или конвертацию в другой формат) и
+  распространять такие производные версии.
+- Распространять Пак или любые входящие в него ассеты (модели, текстуры,
+  звуки, конфигурации) отдельно, частично или напрямую внутри архивов других
+  паков, модов или серверных сборок.
+- Портировать модели или иные ассеты Пака на другие платформы, движки, игры
+  (включая обратный порт в OMSI и другие симуляторы) или версии Minecraft /
+  базового мода, отличные от официально поддерживаемых.
+- Использовать Пак или его часть в коммерческих проектах, включая
+  монетизированные сборки, серверы с платным доступом или платные заказы.
+- Перезаливать Пак или его часть на сторонние сайты и площадки от своего имени
+  или без указания оригинального Автора.
+
+Любое использование наработок Автора вне игры Minecraft (например, в
+портфолио, коммерческой 3D-визуализации, других играх и т.п.) возможно
+только по отдельной письменной договорённости с Автором.
+
+## Сторонние ассеты и техническая адаптация
+
+Базовые 3D-модели, исходные текстуры (шаблоны/развёртки) и звуковые эффекты,
+перечисленные в CREDITS.md как созданные сторонними авторами, остаются
+интеллектуальной собственностью их законных правообладателей.
+
+Для обеспечения совместимости и максимальной производительности в Minecraft
+Автором выполнена следующая техническая адаптация:
+- **3D-модели:** базовая геометрия была глубоко оптимизирована и
+  переработана Автором под движок Minecraft.
+- **Текстуры:** исходные базовые текстуры были сконвертированы в формат
+  `.png` исключительно для технической поддержки игрой; авторские ливреи
+  (перекраски), нарисованные Автором, являются его собственной разработкой.
+- **Звуки:** сторонние аудиофайлы были сконвертированы и настроены для работы
+  со звуковым движком Minecraft.
+
+Использование сторонних ассетов в составе Пака распространяется только на
+работу в рамках Solaris Transport Pack в его текущем виде и **не
+предоставляет третьим лицам** права извлекать, портировать, изменять или
+иным образом использовать эти файлы отдельно от Пака. Любое отдельное
+использование сторонних моделей, базовых текстур или звуков (извлечение,
+порт на другую платформу/игру, редактирование и т.д.) регулируется условиями
+конкретного автора в CREDITS.md и возможно **только с его личного разрешения
+либо при соблюдении его исходной лицензии**. Автор Пака не вправе давать
+такие разрешения от имени сторонних создателей.
+
+Отказ от ответственности (Товарные знаки)
+
+«Solaris», «Urbino», «Trollino», а также названия и дизайн моделей являются
+товарными знаками компании Solaris Bus & Coach sp. z o.o. Данный Пак
+является неофициальной фанатской разработкой и не связан с компанией Solaris
+Bus & Coach sp. z o.o., не одобрен и не спонсируется ею.
+
+Нарушение условий
+
+Использование Пака или его частей с нарушением перечисленных выше условий
+является нарушением авторских прав Автора (и, в отношении сторонних моделей,
+— прав их авторов) и может повлечь требование об удалении материалов с
+площадок размещения (включая, но не ограничиваясь, подачу жалоб по процедуре
+DMCA), а также иные меры защиты прав, предусмотренные законодательством.
+
+Получение разрешения
+
+Для получения разрешения на использование, выходящее за рамки перечисленного
+выше (порт, распространение, коммерческое использование и т.д.), обращайтесь к
+Автору напрямую через страницу проекта на Modrinth или иные указанные там
+контакты.
+Данная лицензия действует в отношении версий Пака, опубликованных начиная с
+даты её принятия. Версии, ранее распространявшиеся на условиях лицензии
+CC-BY-4.0, продолжают быть доступны на условиях CC-BY-4.0 для тех, кто
+получил их до смены лицензии; это не отменяет действие настоящей лицензии на
+все последующие обновления и релизы Пака.
